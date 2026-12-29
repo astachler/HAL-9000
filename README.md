@@ -1,1 +1,1 @@
-**Kubernetes Cluster od Arno**
+**Kubernetes Cluster of Arno**
